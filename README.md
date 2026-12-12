@@ -20,5 +20,5 @@
 `TypeScript` `Next.js` `PostgreSQL` `Swift`  [<img src="assets/aws.svg" alt="AWS Certified Solutions Architect – Associate" valign="middle">](https://www.credly.com/badges/0a2a4c5c-394b-4bcb-9b2e-f2a19c8e02a3/public_url)
 
 <!-- activity -->
-<img src="assets/activity.svg" width="100" alt="Weekly GitHub contributions">  <sub>1,006 contributions · 46 PRs · past year</sub>
+<img src="assets/activity.svg" width="100" alt="Weekly GitHub contributions">  <sub>1,007 contributions · 46 PRs · past year</sub>
 <!-- /activity -->
