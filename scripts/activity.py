@@ -23,5 +23,5 @@ readme = Path("README.md")
 before, rest = readme.read_text().split("<!-- activity -->")
 _, after = rest.split("<!-- /activity -->")
 readme.write_text(f'''{before}<!-- activity -->
-<img src="assets/activity.svg" width="100" alt="Weekly GitHub contributions">  <sub>{calendar["totalContributions"]:,} contributions · {activity["totalPullRequestContributions"]:,} PRs · past year</sub>
+<img src="assets/activity.svg" width="86" alt="Weekly GitHub contributions">  <sub>{calendar["totalContributions"]:,} contributions · {activity["totalPullRequestContributions"]:,} PRs · past year</sub>
 <!-- /activity -->{after}''')
